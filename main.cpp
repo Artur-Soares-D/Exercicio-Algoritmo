@@ -36,7 +36,6 @@ int main()
     while (!(cin>>quant) || quant < 0 || quant > QTD_ESTUDANTES){
         cout<<"O valor digitado não é válido. Por favor, digite novamente: "<<endl;
         cin.clear();
-        cin.ignore(1000, '\n');
     }
     Estudante estudantes[QTD_ESTUDANTES];
 
@@ -58,8 +57,7 @@ int main()
             printf("Digite a nota %d do aluno %s: ", j + 1, est->nome.c_str());
             while (!(cin>>est->notas[j]) || est->notas[j] < 0 || est->notas[j] > 10){
                 cout<<"Comando inválido, por favor digite a nota novamente: ";
-                cin.clear();
-                
+                cin.clear();  
             }
         }
         cout<<endl;
@@ -77,11 +75,11 @@ int main()
     }
     printf("''' \n");
     cout<< left << setw(15) << "Nome"
-        << setw(8) << "Nota1"
-        << setw(8) << "Nota2"
-        << setw(8) << "Nota3"
-        << setw(10) << "Media"
-        << setw(12) << "Situacao" << endl;
+        << setw(8) << "Nota-1"
+        << setw(8) << "Nota-2"
+        << setw(8) << "Nota-3"
+        << setw(10) << "Média"
+        << setw(12) << "Situação" << endl;
     
     for (int i = 0; i < quant; i++) {
         double n1, n2, n3;
